@@ -1,0 +1,13 @@
+{
+  "name": "Test1",
+  "version": "0.0.0",
+  "description": "Project for Test in Class",
+  "main": "index.js",
+  "repository": "https://github.com/0elek255w/origin.git",
+  "author": "0elek255w <187811097+0elek255w@users.noreply.github.com>",
+  "license": "MIT",
+  "private": null,
+  "dependencies": {
+    "react": "^19.0.0"
+  }
+}
